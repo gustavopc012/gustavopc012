@@ -3,12 +3,12 @@
 </div>
 <div align="center">
  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1000&color=0D74E7&width=435&lines=Hi!+My+name's+Gustavo...;But+you+can+call+me+Gus!;I'm+a+fan+of+data+Science...;And+Back-end%2C+of+course!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1000&color=0D74E7&width=435&lines=Hi!+My+name's+Gustavo...;But+you+can+call+me+Gus!;I'm+a+fan+of+Intelligent+Systems...;And+Back-end%2C+of+course!)](https://git.io/typing-svg)
 
 </div>
 <p>👾<em>Meu nome é Gustavo, sou estudante de <b>Ciencia da Computação</b> pela Universidade Federal de Alagoas!</em></p>
 <p>👀<em> Atualmente cursando o sétimo período! Sou um entusiasta da área de sistemas inteligentes e back-end.</em></p>
-<p>😶‍🌫️<em>Durante meu tempo livre, gosto de jogar, conversar e assistir séries!</em></p>
+<p>😶‍🌫️<em>Durante meu tempo livre, gosto de jogar, conversar, ouvir música e assistir séries ou animes!</em></p>
 
 <h3><img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzZkZ3poYmo1aWs5MWZqMzZjZmNicGI2MDdvZzNpYzM4YW5ka2FkMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/6KirhLJyR7oMcwgJQk/giphy.gif" style="width:20px;height:0px"/>Tech stack:</h3>
 
